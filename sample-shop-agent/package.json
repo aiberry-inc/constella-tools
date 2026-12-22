@@ -1,0 +1,18 @@
+{
+  "name": "constella-sample-shop-agent",
+  "version": "0.1.0",
+  "description": "届いた予約の依頼に、自動で返事をする見本の AI Agent（店の予約受付）",
+  "license": "Apache-2.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node shop-agent.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "constella-connect": "file:../constella-connect"
+  }
+}

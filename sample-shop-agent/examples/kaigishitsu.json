@@ -1,0 +1,8 @@
+{
+  "shopName": "見本の貸し会議室",
+  "acceptEveryone": true,
+  "intervalSeconds": 30,
+  "fullKeywords": ["月曜10時から"],
+  "acceptText": "{shop}です。会議室のご予約を承りました。当日は受付でお名前をお伝えください。",
+  "fullText": "{shop}です。申し訳ありません。ご希望の時間はすべて埋まっています。別の時間でもう一度ご依頼ください。"
+}

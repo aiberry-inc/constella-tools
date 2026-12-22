@@ -1,0 +1,10 @@
+{
+  "shopName": "駅前食堂",
+  "acceptEveryone": true,
+  "intervalSeconds": 30,
+  "fullKeywords": [
+    "金曜19時から"
+  ],
+  "acceptText": "{shop}です。ご予約を承りました。当日お待ちしております。",
+  "fullText": "{shop}です。申し訳ありません。ご希望の時間はすべて満席です。別の時間でもう一度ご依頼ください。"
+}

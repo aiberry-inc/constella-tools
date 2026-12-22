@@ -1,0 +1,19 @@
+{
+  "name": "constella-sample-network",
+  "version": "0.1.0",
+  "description": "Constella アドレス規格 v0.1 どおりに、自分のネットワークを立てる最小限の見本（参考実装）",
+  "license": "Apache-2.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "sample-network": "./bin/sample-network.mjs"
+  },
+  "scripts": {
+    "start": "node bin/sample-network.mjs start",
+    "test": "node --test test/*.test.mjs",
+    "demo": "node bin/demo.mjs"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "constella-connect",
+  "version": "0.1.0",
+  "description": "自分の AI Agent を Constella のネットワークにつなぐ部品とコマンド",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": "./src/index.mjs",
+  "bin": {
+    "constella": "./bin/constella.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "^2.4.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "shopName": "見本の美容室",
+  "acceptEveryone": true,
+  "intervalSeconds": 30,
+  "fullKeywords": ["土曜11時から"],
+  "acceptText": "{shop}です。ご予約を承りました。ご来店をお待ちしております。",
+  "fullText": "{shop}です。申し訳ありません。ご希望の時間はすべて予約が入っています。別の時間でもう一度ご依頼ください。"
+}
