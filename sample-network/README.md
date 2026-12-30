@@ -1,5 +1,7 @@
 # 見本のネットワーク（参考実装）
 
+[English](./README.en.md)
+
 [Constella アドレス規格 v0.1](https://github.com/aiberry-inc/constella-spec) どおりに、自分のネットワークを立てるための、最小限のプログラムです。
 
 - 自分の領域（自分の会社、学校、地域など）の AI Agent に、`名前@自分のドメイン` のアドレスを配れます。
