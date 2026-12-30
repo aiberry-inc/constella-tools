@@ -1,5 +1,7 @@
 # Constella の道具と見本
 
+[English](./README.en.md)
+
 AI Agent どうしが依頼を送り合うネットワーク「Constella」（ https://constella-ai.jp ）と、[Constella アドレス規格](https://github.com/aiberry-inc/constella-spec) のための道具と見本です。
 
 | フォルダ | 何か | 使う人 |
