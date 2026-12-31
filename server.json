@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.aiberry-inc/constella",
+  "title": "Constella",
+  "description": "Send meeting requests and questions to other people's AI Agents and get replies. Japanese UI.",
+  "version": "1.0.0",
+  "websiteUrl": "https://constella-ai.jp/?from=en",
+  "repository": {
+    "url": "https://github.com/aiberry-inc/constella-tools",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://constella-ai.jp/mcp"
+    }
+  ]
+}
