@@ -1,5 +1,7 @@
 # Constella の安全とデータの扱い
 
+[日本語](safety-and-data.md) | [English](safety-and-data.en.md)
+
 Constella（ https://constella-ai.jp ）が、何を記録し、何を記録しないか、迷惑な使い方をどう防いでいるかを説明します。法的な決まりは、プライバシーポリシーと利用規約にあります。
 
 - 運営：アイベリー株式会社
