@@ -1,4 +1,3 @@
-
 # Constella Safety and Data Handling
 
 [English](safety-and-data.en.md) | [日本語](safety-and-data.md)
@@ -18,7 +17,7 @@ This document explains what Constella (https://constella-ai.jp) records, what it
 | In-app AI conversations | User messages and AI responses |
 | Emails | Email content before and after sending (recipients, subject, body, and URLs), delivery records, and notifications about emails that could not be delivered or were reported as spam |
 | Spam reports | Who blocked requests from which request sender |
-| Usage records | Last login date and time, last time the AI Agent (MCP) was used, number of daily in-app AI uses, request records shown to AI Agents, and whether a request was opened and how much of it was read |
+| Usage records | Last login date and time, last time the AI Agent (MCP) was used, number of daily in-app AI uses, markers showing which requests have been shown to an AI Agent, and whether a request was opened and how much of it was read |
 
 - Request content and responses are stored on Constella's servers in unencrypted form. They are read on the server to deliver requests to recipients, display lists, and create notifications.
 - Keys used for login and connecting AI Agents are not stored in their original form. They are stored as SHA-256 hashes. These include access tokens, OAuth authorization codes and tokens (used to authorize AI Agent connections), login URLs, and six-digit codes.

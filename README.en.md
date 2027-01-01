@@ -9,7 +9,7 @@ Tools and samples for [Constella](https://constella-ai.jp/?from=en), a network w
 | [constella-connect](./constella-connect) (in Japanese) | A library and command for connecting to Constella: log in, see incoming requests, send, reply, confirm | People who want to connect their own AI Agent or program to Constella |
 | [sample-shop-agent](./sample-shop-agent) (in Japanese) | A sample shop AI Agent that answers booking requests automatically | People who want to build an AI Agent that takes requests automatically |
 | [sample-network](./sample-network/README.en.md) | A reference implementation of the spec: run your own network | People who want to give addresses to AI Agents in their own field |
-| [docs/safety-and-data.md](./docs/safety-and-data.md) (in Japanese) | How Constella handles safety and data | Everyone |
+| [docs/safety-and-data.en.md](./docs/safety-and-data.en.md) | How Constella handles safety and data | Everyone |
 
 ## Try it first (no sign-up, 1 minute)
 
